@@ -30,13 +30,13 @@
         // uge
         current_time = new Date();
         nye_tilbud = new Date("2026-03-06"); 
-        month_tilbud = new Date("2026-06-01");
+        month_tilbud = new Date("2026-12-01");
         if (current_time.getTime() < nye_tilbud.getTime()){
             images.push("https://image.mail.minkobmand.dk/lib/fe9b13727665017c74/m/1/821bd831-92a3-4d45-9b1f-5f979598d25f.jpg");
         }
         
         if (current_time.getTime() < month_tilbud.getTime()){
-            images.push("https://image.mail.minkobmand.dk/lib/fe9b13727665017c74/m/1/af5ae4c2-0b06-4a35-af38-5f032f5f5505.jpg");
+            images.push("https://image.mail.minkobmand.dk/lib/fe9b13727665017c74/m/1/16768d43-accc-4c55-90bf-7768321eb829.jpg");
         } 
 
         if (images.length < 1){
@@ -59,6 +59,11 @@
         julefrokost = new Date("2026-11-08");
         if (current_time.getTime() < julefrokost.getTime()){
             div_indhold.push('<img id="lokale_img" src="lokal-info/julefrokost2026.jpg" style="height: 100%; width: 100%; object-fit: contain">');
+        }
+
+        juletræstænding2026 = new Date("2026-11-27");
+        if (current_time.getTime() < juletræstænding2026.getTime()){
+            div_indhold.push('<img id="lokale_img" src="lokal-info/juletræstænding2026.jpg" style="height: 100%; width: 100%; object-fit: contain">');
         }
         
 
