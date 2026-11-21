@@ -56,9 +56,14 @@
 
 
 
-        julefrokost = new Date("2026-11-08");
-        if (current_time.getTime() < julefrokost.getTime()){
-            div_indhold.push('<img id="lokale_img" src="lokal-info/julefrokost2026.jpg" style="height: 100%; width: 100%; object-fit: contain">');
+        julestueopslag = new Date("2026-11-30");
+        if (current_time.getTime() < julestueopslag.getTime()){
+            div_indhold.push('<img id="lokale_img" src="lokal-info/julestueopslag.jpg" style="height: 100%; width: 100%; object-fit: contain">');
+        }
+
+        spejderjulemarked = new Date("2026-11-30");
+        if (current_time.getTime() < spejderjulemarked.getTime()){
+            div_indhold.push('<img id="lokale_img" src="lokal-info/spejderjulemarked.jpg" style="height: 100%; width: 100%; object-fit: contain">');
         }
 
         juletræstænding2026 = new Date("2026-11-27");
